@@ -14,7 +14,7 @@ input int StopLoss = 50;
 int OnInit()
   {
    // Executes once upon chart attachment
-   Print("System Initialized.");
+   Print("System Initialized");
    return(INIT_SUCCEEDED);
   }
 
