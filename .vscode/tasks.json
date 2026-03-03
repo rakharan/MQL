@@ -1,0 +1,18 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "MQL4: Compile and Deploy",
+            "type": "shell",
+            "command": "call \"C:\\Program Files (x86)\\Maxrich Group MT4 Terminal\\metaeditor.exe\" /compile:\"${file}\" /log & type \"${fileDirname}\\${fileBasenameNoExtension}.log\" & copy \"${fileDirname}\\${fileBasenameNoExtension}.ex4\" \"C:\\Users\\TFJ-158\\AppData\\Roaming\\MetaQuotes\\Terminal\\1D18247ED62BF5CDBFF533605D0A8527\\MQL4\\Experts\" /Y",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            }
+        }
+    ]
+}
